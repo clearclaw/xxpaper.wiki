@@ -1,9 +1,9 @@
 A value reference happens within a context.  In its largest form the context consists of a klass, a name, a typ, and N.
 
-klass: The broadest type of class of the things being rendered.  eg "company", "train", "marker" etc.
-name: The name of the individual item being rendered, the specific instance of the klass.  For instance the name of the company, or train.
-typ: Sometimes there are multiple things within a given name and klass.  For instance there's a "company" klass, a specific company may have a name (eg "B&O"), and with that specific named company there is a charter, shares, tokens etc (the typs).  
-N: There are N shares for a given company, N trains of a given type etc.  This is the name of that specific one of those things (usually a number as a string, but it can be any unique string).
+- klass: The broadest type of class of the things being rendered.  eg "company", "train", "marker" etc.
+- name: The name of the individual item being rendered, the specific instance of the klass.  For instance the name of the company, or train.
+- typ: Sometimes there are multiple things within a given name and klass.  For instance there's a "company" klass, a specific company may have a name (eg "B&O"), and with that specific named company there is a charter, shares, tokens etc (the typs).  
+- N: There are N shares for a given company, N trains of a given type etc.  This is the name of that specific one of those things (usually a number as a string, but it can be any unique string).
 
 The context informs how XXPaper resolves value references.
 
