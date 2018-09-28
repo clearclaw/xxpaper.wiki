@@ -1,3 +1,10 @@
+The general form of a value reference is `obj/key`, a request for the value of key`for object `obj (within an implicit resolution context).  There are two exceptions to the general form:
+
+1. colour/set/name -- a spacial case (first token is "colour") that overrides the current `klass` context 
+
+2. `obj/.`
+
+
 A value reference happens within a context.  In its largest form the context consists of a klass, a name, a typ, and N.
 
 - klass: The broadest type of class of the things being rendered.  eg "company", "train", "marker" etc.
@@ -6,6 +13,8 @@ A value reference happens within a context.  In its largest form the context con
 - N: There are N shares for a given company, N trains of a given type etc.  This is the name of that specific one of those things (usually a number as a string, but it can be any unique string).
 
 The context informs how XXPaper resolves value references.
+
+
 
 To resolve a value reference, XXPaper queries the following keys in order:
 
@@ -32,3 +41,4 @@ Substituting the values of the context's klass, name, typ etc.  Each of the abov
 
 Slashes are used to indicate subkeys within dictionaries or associative arrays.  Thus AAA/BBB/CCC looks for a CCC value in BBB which is in AAA.
 
+The above progression, essentially a search path, allows the 
